@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Interactive Photo Gallery</title>
+    <link rel="stylesheet" href="./css/style.css" />
+</head>
+
+<body>
+    <main>
+        <h1>Interactive Photo Gallery</h1>
+
+        <!-- Large display area -->
+        <div id="display">
+            <div id="image"></div>
+            <p id="text">Hover over an image below to display it here.</p>
+        </div>
+
+        <!-- Thumbnails -->
+        <div class="thumb-row">
+            <img src="./images/image1.jpg" alt="A peaceful lake at sunrise" class="thumb" onmouseover="upDate(this)"
+                onmouseout="unDo()">
+            <img src="./images/image2.jpg" alt="Mountain trail in autumn" class="thumb" onmouseover="upDate(this)"
+                onmouseout="unDo()">
+            <img src="./images/image3.jpg" alt="City skyline at dusk" class="thumb" onmouseover="upDate(this)"
+                onmouseout="unDo()">
+        </div>
+    </main>
+
+    <script src="./js/main.js"></script>
+</body>
+
+</html>
